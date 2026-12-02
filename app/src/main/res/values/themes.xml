@@ -1,0 +1,18 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.Carnaval.Base" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/theater_burgundy_primary</item>
+        <item name="colorPrimaryVariant">@color/theater_burgundy_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/theater_gold</item>
+        <item name="colorSecondaryVariant">@color/theater_gold</item>
+        <item name="colorOnSecondary">@color/theater_text_dark</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/splash_background_black</item>
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <!-- Customize your theme here. -->
+    </style>
+    <style name="Theme.Carnaval" parent="Theme.Carnaval.Base" />
+</resources>

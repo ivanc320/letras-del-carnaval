@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="theater_burgundy_primary">#7A0C0D</color>
+    <color name="theater_gold">#C5A059</color>
+    <color name="theater_background_light">#FDFBF7</color>
+    <color name="theater_text_dark">#221C1B</color>
+    <color name="theater_artist_text">#FF655B59</color>
+    <color name="theater_card_light">#FFFFFFFF</color>
+
+    <color name="theater_background_dark">#141010</color>
+    <color name="splash_background_black">#000000</color>
+    <color name="theater_lyric_inactive">#99FDFBF7</color>
+
+    <color name="white">#FFFFFFFF</color>
+</resources>
